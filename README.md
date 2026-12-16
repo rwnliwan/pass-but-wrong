@@ -35,7 +35,7 @@ as an addition to feature 041's tests rather than a replacement idea.
   (satisfied / not satisfied / undecidable), with reasons.
 - `evidence_contract.py` — the contract as executable code.
 - `tests/test_evidence_contract.py` — 8 pytest cases, each naming its
-  evidence class and expected verdict. Two cases end undecidable on
+  evidence class and expected verdict. Four cases end undecidable on
   purpose: routing to a human is a passing outcome, not an error. No path
   lets a signed attestation alone produce "satisfied".
 - `DESIGN-PROPOSAL.md` — one-page proposal for stating the evidence
