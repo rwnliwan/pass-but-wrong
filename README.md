@@ -1,6 +1,6 @@
 # PassButWrong — an evidence contract for OSPS-VM-01.01
 
-A PASS is a claim, not proof. This small prototype asks, for one OpenSSF
+A PASS is a claim, not proof. Compared and selected with agent assistance; published as applicant evidence on 16 December 2026. This small prototype asks, for one OpenSSF
 Baseline control, what evidence is actually enough to support that claim.
 
 **Control:** OSPS-VM-01.01 `DisclosurePolicy` — "Security policy includes
